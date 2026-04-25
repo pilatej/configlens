@@ -1,0 +1,15 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+build/
+venv/
+*.egg
+.tox/
+.ruff_cache/
+dist/
+env/
